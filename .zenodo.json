@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20143: Pediatric Infectious Diseases, Vaccine Protection, Rapid Diagnostics Antibiotic Sparing, and Neonatal Sepsis",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20143: Pediatric Infectious Diseases (Lepage & Blumental, Front. Pediatrics 2017)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "pediatrics",
+    "infectious-diseases",
+    "antibiotic-stewardship",
+    "hlth-20143"
+  ]
+}
