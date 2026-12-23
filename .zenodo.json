@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20143: Pediatric Infectious Diseases, Vaccine Protection, Rapid Diagnostics Antibiotic Sparing, and Neonatal Sepsis",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20143: Pediatric Infectious Diseases (Lepage & Blumental, Front. Pediatrics 2017)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20143: Pediatric Infectious Diseases, Vaccine Protection, Rapid Diagnostics Antibiotic Sparing, and Neonatal Sepsis",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20143</strong> (Philippe Lepage and Sophie Blumental, <em>Specialty Grand Challenge In Pediatric Infectious Diseases</em>, <em>Frontiers in Pediatrics</em>, 2017, DOI: 10.3389/fped.2017.00185), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Pediatric Infectious Diseases, Vaccine Protection, Rapid Diagnostics Antibiotic Sparing, and Neonatal Sepsis</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>pediatric_vaccine_herd_protection_gain</code> shows that for baseline burden <code>I &gt; 0</code> and efficacy <code>e &gt; 0</code>, raising coverage from <code>p1</code> to <code>p2</code> (<code>p1 &lt; p2</code>) cuts residual burden <code>I(1 − e·p1)</code> by exactly <code>I·e·(p2 − p1) &gt; 0</code>; (2) <code>rapid_diagnostics_antibiotic_sparing_bound</code> shows that for scale <code>V &gt; 0</code>, increasing <code>s1</code> to <code>s2</code> (<code>s1 &lt; s2</code>) reduces residual burden <code>V(1 − s1)</code> by <code>V(s2 − s1) &gt; 0</code>; (3) <code>neonatal_sepsis_early_treatment_threshold</code> (neonatal sepsis early treatment threshold) establishes <code>0 &lt; (f0 − f1) · L − C ↔ C &lt; (f0 − f1) · L</code>; (4) <code>child_survival_cohort_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · s0 i) &lt; finSum (fun i =&gt; N i · s1 i)</code>). A concrete exact-rational witness <code>pediatric_infectious_witness</code> over <code>RatQ</code> verifies <code>V = 1000, s1 = 3/5, s2 = 9/10</code> satisfying <code>V·(1 − s1) − V·(1 − s2) = 300 ∧ V·(1 − s2) &lt; V·(1 − s1)</code>.</p><p>All proofs are machine-checked in <code>PediatricInfectiousDiseasesResolution.lean</code> (1,164 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20143-pediatric-infectious-diseases-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "infectious-diseases",
     "antibiotic-stewardship",
     "hlth-20143"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fped.2017.00185",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
